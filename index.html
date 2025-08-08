@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="utf-8">
+      <title>House</title>
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <!--fonts family Roboto and Nunito--> 
+      <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;1,100;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+      <!--bootstrap file-->   
+      <link rel="stylesheet" type="text/css"href="css/bootstrap.css">
+      <!-- owl css -->
+      <link rel="stylesheet" type="text/css" href="css/owl.css">
+      <!-- contact number css -->
+      <link rel="stylesheet" href="css/number.css">
+      <!--custom css--> 
+      <link rel="stylesheet"type="text/css"href="css/style.css">
+   </head>
+   <body>
+      <!--header section start-->
+      <header>
+         <div class="nave">
+            <div class="container">
+               <nav class="mt-lg-3 mt-xl-4">
+                  <div class="logo">
+                     <img src="images/logo.png" alt="brand logo image">
+                  </div>
+                  <div class="hamburger"></div>
+                  <div class="nav-links">
+                     <ul class=" d-flex my-auto">
+                        <li><a href="#">On sale</a></li>
+                        <li><a href="#">For rent</a></li>
+                        <li><a href="#">New Residential Project</a></li>
+                        <li><a href="#">Property News</a></li>
+                     </ul>
+                  </div>
+               </nav>
+            </div>
+         </div>
+      </header>
+      <!--header section end-->
+      <!-- hero-section start -->
+      <section class="hero-background">
+         <div class="Slider">
+         <div class="Slider-content">
+            <div class="Slider-content-inner">
+               <div class="hero-inner">
+                  <div class="container">
+                     <div class="hero-top">
+                        <h1>Quality home services, on demand</h1>
+                        <p>Experienced, hand-picked Professionals to serve you at your doorstep</p>
+                     </div>
+                     <div class="hero-down">
+                        <div class="hero-down-inner">
+                           <div class="form-validation">
+                              <form name="contactForm" onsubmit="return validateForm()">
+                                 <div class="row">
+                                    <div class="col-lg-3 col-12">
+                                       <div class="name">
+                                          <div class="error" id="nameErr"></div>
+                                          <input type="text" name="name" placeholder="Inter your name" autocomplete="off">
+                                       </div>
+                                    </div>
+                                    <div class="col-lg-9 col-12">
+                                       <div class="e-mail mt-3 mt-lg-0">
+                                          <div class="error" id="emailErr"></div>
+                                          <input type="text" name="email" placeholder="Inter your e-mail" autocomplete="off">
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="row mt-lg-3">
+                                    <div class="col-lg-3 col-12">
+                                       <div class="country mt-3 mt-lg-0">
+                                          <div class="niceCountryInputSelector"data-selectedcountry="US" data-showspecial="false" data-showflags="true" data-i18nall="All selected"
+                                             data-i18nnofilter="No selection" data-i18nfilter="Filter" data-onchangecallback="onChangeCallback">
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="col-lg-9 col-12">
+                                       <div class="boxs">
+                                          <div class="row">
+                                             <div class="inner-box d-flex justify-content-between flex-column flex-lg-row">
+                                                <div class="mobile mt-3 mt-lg-0">
+                                                   <input type="text" name="mobile" maxlength="10" placeholder="Contact" autocomplete="off">
+                                                   <div class="error" id="mobileErr"></div>
+                                                </div>
+                                                <div class="clock mt-3 mt-lg-0 text-lg-center">
+                                                   <img class="time1" src="images/clock.png">
+                                                   <input id="timepicker1" type="text" name="timepicker1" placeholder="Time"/>
+                                                </div>
+                                                <div class="date mt-3 mt-lg-0">
+                                                   <input type="date" id="date" placeholder="Date" autocomplete="off">
+                                                   <!--  <img class="clander" src="images/clander.png"> -->
+                                                </div>
+                                                <div class="submit-button mt-3 mt-lg-0">
+                                                   <input type="submit" value="Submit">
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                              </form>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="Slider-slide show">
+                  <img class="img-fluid" src="images/Group.png">
+               </div>
+               <div class="Slider-slide">
+                  <img class="img-fluid" src="images/img-seedtribe-homepage-hero-3.jpg">
+               </div>
+               <div class="Slider-slide">
+                  <img class="img-fluid" src="images/img-seedtribe-homepage-hero-2.jpg">
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- hero-section end -->
+      <!-- card-section start -->
+      <section>
+         <div class="container">
+            <div class="card-section">
+               <div class="tab d-flex justify-content-around">
+                  <button class="tablinks active" onclick="openCity(event, 'London')" id="defaultOpen">Basic</button>
+                  <button class="tablinks" onclick="openCity(event, 'Paris')">premium</button>
+                  <button class="tablinks" onclick="openCity(event, 'Tokyo')">Gold</button>
+               </div>
+               <div id="London" class="tabcontent mt-3">
+                  <div class="row justify-content-center">
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner">
+                           <img class="img-fluid" src="images/staire.png" alt="stair image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Same great quality. New lower prices.</p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner mt-4 mt-sm-0">
+                           <img class="img-fluid" src="images/glass.png" alt="stair image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Everyday Essentials, High quality affordable </p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner mt-4 mt-lg-0">
+                           <img class="img-fluid" src="images/chair.png" alt="stair image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Join the makeover journey </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div id="Paris" class="tabcontent mt-3">
+                  <div class="row justify-content-center">
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner">
+                           <img class="img-fluid" src="images/galry-1.png" alt="stair image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Same great quality. New lower prices.</p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner">
+                           <img class="img-fluid" src="images/galry-2.png" alt="stair image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Everyday Essentials, High quality affordable </p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner mt-4 mt-lg-0">
+                           <img class="img-fluid" src="images/galry-3.png" alt="stair image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Join the makeover journey </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div id="Tokyo" class="tabcontent mt-3">
+                  <div class="row justify-content-center">
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner">
+                           <img class="img-fluid" src="images/staire.png" alt="galry image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Same great quality. New lower prices.</p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner">
+                           <img class="img-fluid" src="images/glass.png" alt="galry image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Everyday Essentials, High quality affordable </p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-12 col-sm-6 col-lg-4">
+                        <div class="card-inner mt-4 mt-lg-0">
+                           <img class="img-fluid" src="images/chair.png" alt="galry image">
+                           <div class="button-data py-4 px-2">
+                              <button type="button" class="px-3 py-2">
+                              <img src="images/Vector1.png" alt="next image">
+                              </button>
+                              <p class="ms-3 my-auto">Join the makeover journey </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- card-section end -->
+      <!-- box section start -->
+      <section>
+         <div class="box">
+            <div class="container">
+               <div class="row">
+                  <div class="col-lg-6 col-12">
+                     <h2>Why HOUSESALE Company?</h2>
+                     <div class="accordion">
+                        <div class="box-1">
+                           <div class="img-box">
+                              <img class="img-fluid  mb-3 mb-lg-0" src="images/promote.png" alt="promote image">
+                              <div class="accordion__item">
+                                 <h5 id="accordion__trigger-1" class="accordion__item--trigger" aria-expanded="false" aria-controls="accordion__panel-1">
+                                    Transparent pricing 
+                                 </h5>
+                                 <div id="accordion__panel-1" class="accordion__item--panel" role="region" aria-labelledby="accordion__trigger-1">
+                                    <p>See fixed prices before you book. No hidden charges.</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="box-1">
+                           <div class="img-box">
+                              <img class="img-fluid mb-3 mb-lg-0" src="images/chat2.png" alt="chat image">
+                              <div class="accordion__item">
+                                 <h5 id="accordion__trigger-1" class="accordion__item--trigger" aria-expanded="false" aria-controls="accordion__panel-1">
+                                    Experts only
+                                 </h5>
+                                 <div id="accordion__panel-1" class="accordion__item--panel" role="region" aria-labelledby="accordion__trigger-1">
+                                    <p>Our professionals are well trained and have on-job expertise.</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="box-1">
+                           <div class="img-box">
+                              <img class="img-fluid  mb-3 mb-lg-0" src="images/chat1.png" alt="chat image">
+                              <div class="accordion__item">
+                                 <h5 id="accordion__trigger-1" class="accordion__item--trigger" aria-expanded="false" aria-controls="accordion__panel-1">
+                                    Fully equipped
+                                 </h5>
+                                 <div id="accordion__panel-1" class="accordion__item--panel" role="region" aria-labelledby="accordion__trigger-1">
+                                    <p>We bring everything needed to get the job done well.</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-6 col-12">
+                     <div class="box-2 text-center text-lg-start">
+                        <img class="img-fluid" src="images/Group2.png" alt="group image">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- box section end -->
+      <!-- phone-card-section start -->
+      <section>
+         <div class="container">
+         <div class="phone-box text-center text-lg-start">
+            <div class="phone-inner">
+               <h1>Book professionals from your phone</h1>
+               <p>Enter your mobile number to get the professionals help</p>
+               <div class="phone-iner-text p-2">
+                  <div class="phone">
+                     <div class="form-group">
+                        <input type="text" id="mobile_code" class="form-control" placeholder="Contact" name="name">
+                     </div>
+                     <div class="form-group">
+                        <button id="save" class="btn btn-warning button-4 px-4 py-0 px-sm-5 py-sm-1" type="submit">Send</button>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- phone-card-section end -->
+      <!-- galler section start -->
+      <section>
+         <div class="container">
+            <div class="galry">
+               <h1>More ideas and inspiration</h1>
+               <div class="row text-center text-md-start">
+                  <div class="col-lg-3 col-12 col-sm-6">
+                     <div class="img-overlay">
+                        <img class="img-fluid" src="images/galry1.png" alt="galry image">
+                        <div class="overlay">
+                           <div class="text">
+                              <h1>Home</h1>
+                              <p>A home is the physical embodiment of the people who inhabit it, so it's no wonder that it's such a special place for so many. </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-12 col-sm-6">
+                     <div class="img-overlay mt-4 mt-sm-0">
+                        <img class="img-fluid" src="images/galry2.png" alt="galry image">
+                        <div class="overlay">
+                           <div class="text">
+                              <h1>Home</h1>
+                              <p>A home is the physical embodiment of the people who inhabit it, so it's no wonder that it's such a special place for so many. </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-12 col-sm-6">
+                     <div class="img-overlay mt-4 mt-lg-0">
+                        <img class="img-fluid" src="images/galry3.png" alt="galry image">
+                        <div class="overlay">
+                           <div class="text">
+                              <h1>Home</h1>
+                              <p>A home is the physical embodiment of the people who inhabit it, so it's no wonder that it's such a special place for so many.</p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-12 col-sm-6">
+                     <div class="img-overlay mt-4 mt-lg-0">
+                        <img class="img-fluid" src="images/galry4.png" alt="galry image">
+                        <div class="overlay">
+                           <div class="text">
+                              <h1>Home</h1>
+                              <p>A home is the physical embodiment of the people who inhabit it, so it's no wonder that it's such a special place for so many. </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-12 col-sm-6">
+                     <div class="img-overlay mt-4">
+                        <img class="img-fluid" src="images/galry2.png" alt="galry image">
+                        <div class="overlay">
+                           <div class="text">
+                              <h1>Home</h1>
+                              <p>A home is the physical embodiment of the people who inhabit it, so it's no wonder that it's such a special place for so many. </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-12 col-sm-6">
+                     <div class="img-overlay mt-4">
+                        <img class="img-fluid" src="images/galry6.png" alt="galry image">
+                        <div class="overlay">
+                           <div class="text">
+                              <h1>Home</h1>
+                              <p>A home is the physical embodiment of the people who inhabit it, so it's no wonder that it's such a special place for so many. </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-12 col-sm-6">
+                     <div class="img-overlay mt-4">
+                        <img class="img-fluid" src="images/galry7.png" alt="galry image">
+                        <div class="overlay">
+                           <div class="text">
+                              <h1>Home</h1>
+                              <p>A home is the physical embodiment of the people who inhabit it, so it's no wonder that it's such a special place for so many. </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-3 col-12 col-sm-6">
+                     <div class="img-overlay mt-4">
+                        <img class="img-fluid" src="images/galry2.png" alt="galry image">
+                        <div class="overlay">
+                           <div class="text">
+                              <h1>Home</h1>
+                              <p>A home is the physical embodiment of the people who inhabit it, so it's no wonder that it's such a special place for so many. </p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- galler section end-->
+      <!-- text-box start -->
+      <section>
+         <div class="container">
+            <div class="text-box">
+               <h1 class="text-center text-lg-start">More ideas and inspiration</h1>
+               <div class="row">
+                  <div class="col-lg-6 col-12">
+                     <div class="text-box-data py-lg-4 text-center text-lg-start">
+                        <p>Housesale chose to work together with the Lebanese designer Nada Debs. We are thrilled to present this collaboration and the LJUV collection, and we hope that you can see, feel, use the connection between a designer from the Middle East  democratic design.<br><br>
+                           Nada Debs is a Levantine designer living and working in Beirut. Her work spans scale and discipline: from product to furniture design to one-off commission across craft, art, fashion, and interiors. Nada grew up in Japan, studied design in Rhode Island School of Design in the US, and has spent significant periods living and traveling the world, finding connections of each of her experiences in all her work. She calls her approach handmade, and heart-made!
+                        </p>
+                        <button type="button" class="px-5 py-2 button-5 btn btn-warning"><a href="#">More Collection</a></button>
+                     </div>
+                  </div>
+                  <div class="col-lg-6 col-12">
+                     <div class="text-box-data mt-5 mt-lg-0 text-center">
+                        <div class="row">
+                           <div class="col-md-12">
+                              <div id="testimonial-slider" class="owl-carousel overflow-hidden">
+                                 <div class="testimonial-item equal-height style-6">
+                                    <img class="" src="images/card3.png" alt="card image">
+                                 </div>
+                                 <div class="testimonial-item equal-height style-6">
+                                    <img class="" src="images/card2.png" alt="card image">       
+                                 </div>
+                                 <div class="testimonial-item equal-height style-6">
+                                    <img class="" src="images/card1.png"alt="card image">
+                                 </div>
+                                 <div class="testimonial-item equal-height style-6">
+                                    <img class="" src="images/card3.png" alt="card image">
+                                 </div>
+                                 <div class="testimonial-item equal-height style-6">
+                                    <img class="" src="images/card2.png" alt="card image">       
+                                 </div>
+                                 <div class="testimonial-item equal-height style-6">
+                                    <img class="" src="images/card1.png"alt="card image">
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- text-box end -->
+      <!-- text-box2 start -->
+      <section>
+         <div class="container">
+            <div class="card-box2">
+               <div class="row">
+                  <div class="col-lg-6 col-12">
+                     <div class="text-box2-left">
+                        <p>Sofas | Beds | Dining | Tv units | Mattresses | Seating | Coffee tables | Wardrobes | Storage | Bookshelves | Shoe racks | Decor| Bathroom | Textiles | Pots & plants | Home electronics | Home improvement | Lighting</p>
+                     </div>
+                  </div>
+                  <div class="col-lg-6 col-12">
+                     <div class="text-box2-right">
+                        <h1>Explore our furniture & home furnishing range</h1>
+                        <h5>IKEA is a global leader in life at home.</h5>
+                        <p>
+                           Whether you just moved into a new home or looking to revamp your current one, we at IKEA are here to inspire you with affordable home furniture solutions, there is a piece of furniture to every corner of your home. Create a home that is perfect for you.<br><br>
+                           Shopping at IKEA is a bit different and exciting compared to your shopping at an everyday retail. It is about experiencing solutions first hand and getting to know ideas and inspirations that can fit perfectly into your home. That’s why, we offer more than 7500 products, solutions at our store along with home furnishing ideas and services for you to explore.<br><br>
+                           When you visit IKEA store, make yourself at home in our many room settings in the store. Squeeze the upholsteries, feel the oriental rugs, try the sofa beds and open the cabinets to feel the quality. On the price tag, you’ll find all you need to know about a product, including where in the store you can pick it up.<br><br>
+                           Since most IKEA furniture is flat-packed, they are quite easy to bring home when you buy from the store.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <div class="container">
+         <div class="logo mt-5  text-center">
+            <div class="row">
+               <div class="col-md-12">
+                  <div id="testimonial-slider-1" class="owl-carousel overflow-hidden">
+                     <div class="testimonial-item equal-height style-6">
+                        <img class="" src="images/Mask-Group-1.png" alt="card image">
+                     </div>
+                     <div class="testimonial-item equal-height style-6">
+                        <img class="" src="images/Mask-Group-2.png" alt="card image">       
+                     </div>
+                     <div class="testimonial-item equal-height style-6">
+                        <img class="" src="images/Mask-Group-3.png"alt="card image">
+                     </div>
+                     <div class="testimonial-item equal-height style-6">
+                        <img class="" src="images/Mask-Group-4.png" alt="card image">
+                     </div>
+                     <div class="testimonial-item equal-height style-6">
+                        <img class="" src="images/Mask-Group-5.png" alt="card image">       
+                     </div>
+                     <div class="testimonial-item equal-height style-6">
+                        <img class="" src="images/Mask-Group-1.png"alt="card image">
+                     </div>
+                     <div class="testimonial-item equal-height style-6">
+                        <img class="" src="images/Mask-Group-2.png" alt="card image">       
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- text-box2 end -->
+      <!-- footer section start -->
+      <footer>
+         <div class="container">
+            <div class="list1">
+               <div class="row text-center">
+                  <div class="col-md-12 col-lg-6 col-6">
+                     <ul class="d-flex justify-content-between flex-column flex-md-row">
+                        <li><a href="#">Delivery Service</a></li>
+                        <li><a href="#">Assembly Service</a></li>
+                        <li><a href="#">Customer Service</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                     </ul>
+                  </div>
+                  <div class="col-md-12 col-lg-6  col-6">
+                     <ul class="d-flex justify-content-between ms-lg-5 flex-column flex-md-row">
+                        <li><a href="#">Near Me</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="row text-center text-md-start">
+               <h1 class="mt-5">Serving in</h1>
+               <div class="col-md-12 col-6 order-0 order-lg-0">
+                  <div class="list2 text-center text-md-start">
+                     <h5 class="mt-3 mb-3">Australia</h5>
+                     <ul class="d-flex justify-content-between flex-column flex-md-row">
+                        <li><a href="#">Sydney </a></li>
+                        <li><a href="#">Albury</a></li>
+                        <li><a href="#">Queensland</a></li>
+                        <li><a href="#">Adelaide </a></li>
+                        <li><a href="#">Hobart</a></li>
+                        <li><a href="#">Darwin</a></li>
+                        <li><a href="#">Canberra</a></li>
+                        <li><a href="#">Perth</a></li>
+                        <li><a href="#">Melbourne</a></li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="col-md-12 col-6 order-2 order-lg-1">
+                  <div class="list3 text-center text-md-start">
+                     <h5 class="mt-3 mb-3">UAE</h5>
+                     <ul class="d-flex justify-content-between flex-column flex-md-row">
+                        <li><a href="#">Dubai</a></li>
+                        <li><a href="#">Abu Dhabi</a></li>
+                        <li><a href="#">Sharjah</a></li>
+                        <li><a href="#">Ajman</a></li>
+                        <li><a href="#">Al Ain</a></li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="col-md-12 col-6 order-1 order-lg-2">
+                  <div class="list4 text-center text-md-start">
+                     <h5 class="mt-3 mb-3">USA</h5>
+                     <ul class="d-flex justify-content-between flex-column flex-md-row">
+                        <li><a href="#">New York</a></li>
+                        <li><a href="#">Los Angeles</a></li>
+                        <li><a href="#">Chicago</a></li>
+                        <li><a href="#">Houston</a></li>
+                        <li><a href="#">Philadelphia</a></li>
+                        <li><a href="#">San Diego</a></li>
+                        <li><a href="#">Washington</a></li>
+                        <li><a href="#">Boston</a></li>
+                        <li><a href="#">Oklahoma City</a></li>
+                        <li><a href="#">Las Vegas</a></li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="col-md-12 col-6 order-3 order-lg-3">
+                  <div class="list5 text-center text-md-start">
+                     <h5 class="mt-3 mb-3">Maxico</h5>
+                     <ul class="d-flex justify-content-between flex-column flex-md-row">
+                        <li><a href="#">Mexico City</a></li>
+                        <li><a href="#">Ecatepec</a></li>
+                        <li><a href="#"> Guadalajara</a></li>
+                        <li><a href="#">Puebla City</a></li>
+                        <li><a href="#">Ciudad Juárez</a></li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="footer-end">
+               <div class="footer-inner">
+                  <div class="row text-center text-lg-start">
+                     <div class="col-lg-2 col-12">
+                        <img class="logo-1" src="images/logo.png">
+                     </div>
+                     <div class="col-lg-7 col-12 order-lg-2 order-3">
+                        <ul class="d-flex justify-content-between mt-5 flex-column flex-md-row">
+                           <li class="order-lg-1 order-3"><a href="#">© 2020 Housesale Technologies Ltd.</a></li>
+                           <li class="order-lg-2"><a href="#">1760  Dancing Dove Lane, New York, USA</a></li>
+                           <li class="order-lg-3"><a href="#">sales@housesales.com</a></li>
+                        </ul>
+                     </div>
+                     <div class="col-lg-3 col-12 order-lg-3 order-1">
+                        <div class="app d-flex justify-content-center">
+                           <img class="img-fluid me-3" src="images/app.png"alt="app image">
+                           <img class="img-fluid" src="images/app1.png" alt="app image">
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!-- footer section end -->
+      <!--jquery file-->
+      <script src="js/jquery.js"></script>
+      <!-- carouse -->
+      <script src="js/carouse.js"></script>
+      <!-- timepicker -->
+      <script src="js/timepicki.js"></script>
+      <!-- coutry selecter -->
+      <script src="js/niceCountryInput.js"></script>  
+      <!-- bootstrat -->
+      <script src="js/bootstrap.js"></script>
+      <!-- phonecode -->
+      <script src="js/phonecode.js"></script>
+      <!--js file-->
+      <script src="js/custom.js"></script>
+   </body>
+</html>
